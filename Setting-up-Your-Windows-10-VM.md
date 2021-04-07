@@ -4,6 +4,11 @@ WSL2 should be installed and ready to run.
 
 Prerequisites for building rd:
 
+* Visual Studio 2019 (preinstalled in the VM))
+  * Run the `Visual Studio Installer` application
+  * Choose to `Modify` Visual Studio: ![screenshot](https://user-images.githubusercontent.com/3977982/113943580-db5c4a00-97b7-11eb-9ec3-7cc50771f0a2.png)
+  * Under `Individual Components`, find and install `MSVC v141 - VS 2017 C++ x64/x86 build tools (v14.16)`: ![screenshot](https://user-images.githubusercontent.com/3977982/113943714-13638d00-97b8-11eb-8f52-998164a6545a.png)
+
 * Git:
 
 Go to https://git-scm.com/downloads and install
